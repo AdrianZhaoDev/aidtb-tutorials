@@ -1,6 +1,6 @@
-# AI大头兵 · AI 编程与多智能体实战资料库
+# AI大头兵（全网同名） · AI 编程与多智能体实战资料库
 
-收录抖音 / B站实操视频的配套图文教程、编排指令与提示词模板。完整内容在线阅读（支持全文搜索与一键复制）：
+收录实操视频的配套图文教程、编排指令与提示词模板。完整内容在线阅读（支持全文搜索与一键复制）：
 
 **👉 [https://ai.lowpriceradar.com](https://ai.lowpriceradar.com)**
 
@@ -15,4 +15,4 @@
 | 05 | [AI 模型从夯到拉锐评（完整图文版）](https://ai.lowpriceradar.com/tutorials/ai-model-tier-list) | 主流大模型真实编程与推理横评 |
 | 06 | [Nano Banana 3 全自动批量生图实战手册](https://ai.lowpriceradar.com/tutorials/nano-banana-3-batch) | Flow Art Skill 零代码安装、多账号池管理与 4 窗口并行 0 点数出图 |
 
-> 抖音 / B站：AI大头兵
+> AI大头兵（全网同名）
