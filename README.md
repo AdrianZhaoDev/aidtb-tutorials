@@ -8,12 +8,12 @@
 
 | 编号 | 教程 | 简介 |
 | :--- | :--- | :--- |
-| 01 | [Orca 保姆级实战手册：多 Agent 编排指令 & Bot 团队搭建](https://ai.lowpriceradar.com/tutorials/orca-guide?from=aidtb-tutorials) | 5 种 `/orchestration` 编排指令、程序员 3 Bot & 自媒体 3 Bot 模板 |
-| 02 | [Orca Bot 自动化配置教程与通用提示词](https://ai.lowpriceradar.com/tutorials/orca-bot-setup?from=aidtb-tutorials) | 一段通用提示词自动探测本机代理环境并生成 `SOUL.md` |
-| 03 | [Antigravity + Google Flow 38 镜快闪大片教程](https://ai.lowpriceradar.com/tutorials/antigravity-flow-38shots?from=aidtb-tutorials) | 0 积分 2K 静帧锁构图 + Veo 3.1 + FFmpeg 代码自动合片 |
-| 04 | [Gemini Neon 4 智能体构建指南](https://ai.lowpriceradar.com/tutorials/gemini-neon4-agent?from=aidtb-tutorials) | 生产级 Agent 架构、图工程、记忆、评估与防失控检查清单 |
-| 05 | [AI 模型从夯到拉锐评（完整图文版）](https://ai.lowpriceradar.com/tutorials/ai-model-tier-list?from=aidtb-tutorials) | 主流大模型真实编程与推理横评 |
-| 06 | [Nano Banana 3 全自动批量生图实战手册](https://ai.lowpriceradar.com/tutorials/nano-banana-3-batch?from=aidtb-tutorials) | Flow Art Skill 零代码安装、多账号池管理与 4 窗口并行 0 点数出图 |
+| 01 | [Orca 保姆级实战手册：多 Agent 编排指令 & Bot 团队搭建指南](https://ai.lowpriceradar.com/tutorials/orca-guide?from=aidtb-tutorials) | 用番茄钟练习五种分工方式，再逐个创建负责规划、编码和审查的 Bot。 |
+| 02 | [Orca Bot 自动化配置教程与通用提示词](https://ai.lowpriceradar.com/tutorials/orca-bot-setup?from=aidtb-tutorials) | 先和 AI 聊清日常工作，拿到专属创建提示词，再到 Orca 创建一个 Bot 并试用。 |
+| 03 | [Antigravity + Google Flow 全自动制作 38 镜快闪大片保姆级教程](https://ai.lowpriceradar.com/tutorials/antigravity-flow-38shots?from=aidtb-tutorials) | 先拆参考片，再试一张图和一段动态镜头。确认构图与费用后，用 FFmpeg 合成 38 镜短片。 |
+| 04 | [使用 Gemini Neon 4 构建可靠的 AI 智能体](https://ai.lowpriceradar.com/tutorials/gemini-neon4-agent?from=aidtb-tutorials) | 用一笔模拟售后申请，练习让 AI 查资料、追问缺项、等待审批，再检查结果。 |
+| 05 | [一线码农：AI 模型从夯到拉锐评（完整图文版）](https://ai.lowpriceradar.com/tutorials/ai-model-tier-list?from=aidtb-tutorials) | 从 13 个档位的实测体验出发，用同一道题比较准确性、速度和费用。 |
+| 06 | [用 Nano Banana 3 全自动批量生图：零基础保姆级实战手册](https://ai.lowpriceradar.com/tutorials/nano-banana-3-batch?from=aidtb-tutorials) | 从一张徽章开始，学会用 Flow Art 管理账号、确认点数、批量出图和补下载。 |
 | 07 | AI最佳实践-基础篇 | 正在录制中，敬请期待 |
 | 08 | AI最佳实践-进阶篇之10x工程师？ | 正在录制中，敬请期待 |
 
