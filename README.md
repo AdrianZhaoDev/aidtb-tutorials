@@ -14,7 +14,7 @@
 | 04 | [使用 Gemini Neon 4 构建可靠的 AI 智能体](https://ai.lowpriceradar.com/tutorials/gemini-neon4-agent?from=aidtb-tutorials) | 用一笔模拟售后申请，练习让 AI 查资料、追问缺项、等待审批，再检查结果。 |
 | 05 | [一线码农：AI 模型从夯到拉锐评（完整图文版）](https://ai.lowpriceradar.com/tutorials/ai-model-tier-list?from=aidtb-tutorials) | 从 13 个档位的实测体验出发，用同一道题比较准确性、速度和费用。 |
 | 06 | [用 Nano Banana 3 全自动批量生图：零基础保姆级实战手册](https://ai.lowpriceradar.com/tutorials/nano-banana-3-batch?from=aidtb-tutorials) | 从一张徽章开始，学会用 Flow Art 管理账号、确认点数、批量出图和补下载。 |
-| 07 | AI最佳实践-基础篇 | 正在录制中，敬请期待 |
+| 07 | [AI 开发最佳实践（基础篇）｜粉丝群配套图文文档](https://ai.lowpriceradar.com/tutorials/ai-dev-best-practices-basics?from=aidtb-tutorials) | 别把 AI 当一次性问答助手，用 6 步路线把它养成越用越默契的队友。 |
 | 08 | AI最佳实践-进阶篇之10x工程师？ | 正在录制中，敬请期待 |
 
 > AI大头兵（全网同名）
