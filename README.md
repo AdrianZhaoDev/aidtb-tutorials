@@ -16,5 +16,6 @@
 | 06 | [用 Nano Banana 3 全自动批量生图：零基础保姆级实战手册](https://ai.lowpriceradar.com/tutorials/nano-banana-3-batch?from=aidtb-tutorials) | 从一张徽章开始，学会用 Flow Art 管理账号、确认点数、批量出图和补下载。 |
 | 07 | [AI 开发最佳实践（基础篇）](https://ai.lowpriceradar.com/tutorials/ai-dev-best-practices-basics?from=aidtb-tutorials) | 别把 AI 当一次性问答助手，用 6 步路线把它养成越用越默契的队友。 |
 | 08 | AI最佳实践-进阶篇之10x工程师？ | 正在录制中，敬请期待 |
+| 09 | 自建远程 MCP 接入 Gemini 网页版与免费部署 | 正在录制中，敬请期待 |
 
 > AI大头兵（全网同名）
