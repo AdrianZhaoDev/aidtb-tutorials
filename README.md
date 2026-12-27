@@ -19,5 +19,6 @@
 | 09 | [自建远程 MCP 接入 Gemini 网页版与免费部署](https://ai.lowpriceradar.com/tutorials/gemini-remote-mcp?from=aidtb-tutorials) | 从给文档站加一条预告开始，搭建只改指定内容的工具，接入 Gemini 并核对发布结果。 |
 | 10 | [Orca Bot 使用场景排行榜！开一家 AI 公司，我只给倒数第一](https://ai.lowpriceradar.com/tutorials/orca-bot-ranking?from=aidtb-tutorials) | 一个主编开四个对话，为什么比给四个机器人分工省事？从日报、共享到换工具，看看哪些步骤能省，哪些确认不能省。 |
 | 11 | [有 Google AI 会员别浪费，用自带显卡免费部署大模型出 AI 视频](https://ai.lowpriceradar.com/tutorials/colab-gpu-video?from=aidtb-tutorials) | 用三个可复制的提示词，只读验号、接入 Colab MCP，先离线自检，再用一镜短测决定是否批量跑。 |
+| 12 | [怎么给 AI 开启记忆：Codex、Antigravity、Claude、OMP、Orca 全实操](https://ai.lowpriceradar.com/tutorials/ai-coding-memory?from=aidtb-tutorials) | 从一个无敏感信息的测试项目开始，打开或检查五款 AI 编程工具的记忆，用新会话验证它到底记住了什么。 |
 
 > AI大头兵（全网同名）
