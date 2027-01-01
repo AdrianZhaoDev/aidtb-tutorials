@@ -20,5 +20,6 @@
 | 10 | [Orca Bot 使用场景排行榜！开一家 AI 公司，我只给倒数第一](https://ai.lowpriceradar.com/tutorials/orca-bot-ranking?from=aidtb-tutorials) | 一个主编开四个对话，为什么比给四个机器人分工省事？从日报、共享到换工具，看看哪些步骤能省，哪些确认不能省。 |
 | 11 | [有 Google AI 会员别浪费，用自带显卡免费部署大模型出 AI 视频](https://ai.lowpriceradar.com/tutorials/colab-gpu-video?from=aidtb-tutorials) | 用三个可复制的提示词，只读验号、接入 Colab MCP，先离线自检，再用一镜短测决定是否批量跑。 |
 | 12 | [怎么给 AI 开启记忆：Codex、Antigravity、Claude、OMP、Orca 全实操](https://ai.lowpriceradar.com/tutorials/ai-coding-memory?from=aidtb-tutorials) | 从一个无敏感信息的测试项目开始，打开或检查五款 AI 编程工具的记忆，用新会话验证它到底记住了什么。 |
+| 13 | [把 38 册人教版课本做成 3D 互动实验！活页课本用法与 3 段 AI 部署扩课提示词](https://ai.lowpriceradar.com/tutorials/livebook-3d-textbook?from=aidtb-tutorials) | 面向老师备课与家长辅导的 3D 活页课本全流程指南：附全部官方网址、3 段逐字可复制提示词，完成本地部署、照规范扩课与本地教材 PDF 导入。 |
 
 > AI大头兵（全网同名）
